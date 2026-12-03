@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AutoPixel Studio</string>
+    <string name="acc_desc">Mengizinkan AutoPixel Studio melakukan ketukan otomatis pada kanvas game Durango: Wild Lands.</string>
+</resources>
